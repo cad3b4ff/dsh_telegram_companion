@@ -1,0 +1,7 @@
+- insert:
+    - id: telegram-companion
+      name: '@local/dsh-telegram-companion'
+      config:
+        apiBase: https://api.telegram.org
+        pollTimeoutSec: 50
+        maxMessageChars: 4000

@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json.schemastore.org/package",
+  "companion": {
+    "title": "Telegram Companion",
+    "description": "Отдельный агент DeepSeek Harness в Telegram: своя рабочая область, история, очередь задач, файлы и память."
+  }
+}
